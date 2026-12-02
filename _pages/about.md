@@ -72,6 +72,8 @@ My current research interests include embodied AI, humanoid robotics, multimodal
 
 <div class="news-list scroll-panel scroll-panel--news">
   <ul>
+    <li><code>2026.12</code> 🎉 Our work "AEA: Alleviating Execution Ambiguity Through Dual-Timescale Visual Memory for Robotic Manipulation" was accepted by <strong>IEEE Robotics and Automation Letters (RA-L)</strong>. <a href="">Paper: Coming soon</a></li>
+    <li><code>2026.12</code> 🎉 Our work "UPINet: Unlocking the Potential of Images Guidance for Point Cloud Completion" was accepted by <strong>Knowledge-Based Systems</strong>. <a href="">Paper: Coming soon</a></li>
     <li><code>2026.11</code> 🎉 Our new preprint "More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation" is now available on <strong>arXiv</strong>. Many thanks to <a href="https://zhangxin-xd.github.io/">Dr. Xin Zhang</a>. <a href="https://arxiv.org/abs/2611.29339">Paper</a></li>
     <li><code>2026.10</code> ✨ I joined the Editorial Board of <a href="https://www.elspub.com/journals/ebi/home"><strong>Embodied and Biomimetic Intelligence</strong></a> as a <strong>Young Editorial Board Member</strong>.</li>
     <li class="news-list__featured">
@@ -112,6 +114,36 @@ My current research interests include embodied AI, humanoid robotics, multimodal
 </div>
 
 # Selected Publications
+
+<div class='paper-box'><div class='paper-box-image'><img src='/images/AEA.png' alt="AEA paper overview" width="100%" loading="lazy" decoding="async"></div>
+<div class='paper-box-text' markdown="1">
+
+**AEA: Alleviating Execution Ambiguity Through Dual-Timescale Visual Memory for Robotic Manipulation**
+
+Zhe Hou, <span class="paper-box-highlight">Moyun Liu*</span> <span class="paper-chip">Corresponding Author</span>, Xingwei Zhao, Bo Tao
+
+**IEEE Robotics and Automation Letters (RA-L), 2026**
+
+<p class="paper-links"><span class="paper-link-placeholder">Paper: Coming soon</span></p>
+
+We combine local visual-change memory with long-horizon episodic memory to alleviate execution ambiguity in robotic manipulation.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='/images/UPINet.png' alt="UPINet paper overview" width="100%" loading="lazy" decoding="async"></div>
+<div class='paper-box-text' markdown="1">
+
+**UPINet: Unlocking the Potential of Images Guidance for Point Cloud Completion**
+
+Jingming Xie, Haotian Dai, <span class="paper-box-highlight">Moyun Liu*</span> <span class="paper-chip">Corresponding Author</span>, Bo Tao, Jing Hao, Xin Zhang, Jiawei Du
+
+**Knowledge-Based Systems, 2026**
+
+<p class="paper-links"><span class="paper-link-placeholder">Paper: Coming soon</span></p>
+
+We combine image-derived global structural priors with multi-scale semantic guidance for coarse-to-fine point cloud completion through bidirectional image-geometry interaction.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><img src='images/MotionLatent.png' alt="Motion-Oriented Latent Reasoning preview" width="100%" loading="lazy" decoding="async"></div>
 <div class='paper-box-text' markdown="1">

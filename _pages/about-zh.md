@@ -70,6 +70,8 @@ author: zh
 
 <div class="news-list scroll-panel scroll-panel--news">
   <ul>
+    <li><code>2026.12</code> 🎉 论文 “AEA: Alleviating Execution Ambiguity Through Dual-Timescale Visual Memory for Robotic Manipulation” 被 <strong>IEEE Robotics and Automation Letters (RA-L)</strong> 录用。<a href="">论文：Coming soon</a></li>
+    <li><code>2026.12</code> 🎉 论文 “UPINet: Unlocking the Potential of Images Guidance for Point Cloud Completion” 被 <strong>Knowledge-Based Systems</strong> 录用。<a href="">论文：Coming soon</a></li>
     <li><code>2026.11</code> 🎉 新预印本 “More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation” 已发布于 <strong>arXiv</strong>。感谢<a href="https://zhangxin-xd.github.io/">张鑫博士</a>。<a href="https://arxiv.org/abs/2611.29339">论文</a></li>
     <li><code>2026.10</code> ✨ 加入期刊 <a href="https://www.elspub.com/journals/ebi/home"><strong>Embodied and Biomimetic Intelligence</strong></a> 青年编委会。</li>
     <li class="news-list__featured">
@@ -110,6 +112,36 @@ author: zh
 </div>
 
 # 代表性论文
+
+<div class='paper-box'><div class='paper-box-image'><img src='/images/AEA.png' alt="AEA 论文示意图" width="100%" loading="lazy" decoding="async"></div>
+<div class='paper-box-text' markdown="1">
+
+**AEA: Alleviating Execution Ambiguity Through Dual-Timescale Visual Memory for Robotic Manipulation**
+
+Zhe Hou, <span class="paper-box-highlight">Moyun Liu*</span> <span class="paper-chip">通讯作者</span>, Xingwei Zhao, Bo Tao
+
+**IEEE Robotics and Automation Letters (RA-L), 2026**
+
+<p class="paper-links"><span class="paper-link-placeholder">论文: Coming soon</span></p>
+
+我们提出双时间尺度视觉记忆方法，结合局部视觉变化记忆与长时程情景记忆，缓解机器人操作中的执行歧义。
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><img src='/images/UPINet.png' alt="UPINet 论文示意图" width="100%" loading="lazy" decoding="async"></div>
+<div class='paper-box-text' markdown="1">
+
+**UPINet: Unlocking the Potential of Images Guidance for Point Cloud Completion**
+
+Jingming Xie, Haotian Dai, <span class="paper-box-highlight">Moyun Liu*</span> <span class="paper-chip">通讯作者</span>, Bo Tao, Jing Hao, Xin Zhang, Jiawei Du
+
+**Knowledge-Based Systems, 2026**
+
+<p class="paper-links"><span class="paper-link-placeholder">论文: Coming soon</span></p>
+
+我们结合图像提供的全局结构先验与多尺度语义引导，通过由粗到细的双向图像—几何交互实现点云补全。
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><img src='/images/MotionLatent.png' alt="Motion-Oriented Latent Reasoning 预览图" width="100%" loading="lazy" decoding="async"></div>
 <div class='paper-box-text' markdown="1">
