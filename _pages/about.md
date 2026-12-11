@@ -44,7 +44,7 @@ redirect_from:
 </section>
 
 <div class="intro-copy" markdown="1">
-I am currently a Postdoctoral Researcher in the School of Mechanical Science and Engineering at Huazhong University of Science and Technology (HUST), working with [Prof. Han Ding](https://en-mse.hust.edu.cn/info/1073/1993.htm) (Academician of the Chinese Academy of Sciences), [Prof. Bo Tao](https://en-mse.hust.edu.cn/info/1089/2064.htm) (Changjiang Distinguished Professor), and [Prof. Xingwei Zhao](https://en-mse.hust.edu.cn/info/1121/2386.htm) (Recipient of the National Science Fund for Excellent Young Scholars).
+I am currently a Postdoctoral Researcher in the School of Mechanical Science and Engineering at Huazhong University of Science and Technology (HUST), under the co-supervision of [Prof. Han Ding](https://en-mse.hust.edu.cn/info/1073/1993.htm) (Academician of the Chinese Academy of Sciences), [Prof. Bo Tao](https://en-mse.hust.edu.cn/info/1089/2064.htm) (Changjiang Distinguished Professor), and [Prof. Xingwei Zhao](https://en-mse.hust.edu.cn/info/1121/2386.htm) (Recipient of the National Science Fund for Excellent Young Scholars).
 
 I received both my M.S. and Ph.D. degrees in Mechanical Science and Engineering from HUST in 2021 and 2025, advised by [Prof. Youping Chen](https://baike.baidu.com/item/%E9%99%88%E5%B9%BC%E5%B9%B3/57397) and [Prof. Jingming Xie](https://mse.hust.edu.cn/info/1145/1415.htm). From 2023 to 2025, I was a visiting student at the A*STAR Centre for Frontier AI Research (CFAR), Singapore, where I worked with [Prof. Joey Tianyi Zhou](https://joeyzhouty.github.io/) and [Dr. Jiawei Du](https://scholar.google.com/citations?user=WrJKEzEAAAAJ&hl=zh-CN&oi=ao).
 

@@ -42,7 +42,7 @@ author: zh
 </section>
 
 <div class="intro-copy" markdown="1">
-我目前在华中科技大学机械科学与工程学院从事博士后研究，与[丁汉教授](https://en-mse.hust.edu.cn/info/1073/1993.htm)（中国科学院院士）、[陶波教授](https://en-mse.hust.edu.cn/info/1089/2064.htm)（长江学者特聘教授）和[赵兴炜教授](https://en-mse.hust.edu.cn/info/1121/2386.htm)（国家优秀青年科学基金获得者）合作开展研究。
+我目前在华中科技大学机械科学与工程学院从事博士后研究，合作导师为[丁汉教授](https://en-mse.hust.edu.cn/info/1073/1993.htm)（中国科学院院士）、[陶波教授](https://en-mse.hust.edu.cn/info/1089/2064.htm)（长江学者特聘教授）和[赵兴炜教授](https://en-mse.hust.edu.cn/info/1121/2386.htm)（国家优秀青年科学基金获得者）。
 
 我于2021年和2025年在华中科技大学机械科学与工程专业分别获得硕士和博士学位，师从[陈幼平教授](https://baike.baidu.com/item/%E9%99%88%E5%B9%BC%E5%B9%B3/57397)与[谢经明教授](https://mse.hust.edu.cn/info/1145/1415.htm)。2023年至2025年，我在新加坡科技研究局前沿人工智能研究中心（A*STAR CFAR）访学，与[周天异教授](https://joeyzhouty.github.io/)和[杜嘉伟博士](https://scholar.google.com/citations?user=WrJKEzEAAAAJ&hl=zh-CN&oi=ao)合作研究。
 
