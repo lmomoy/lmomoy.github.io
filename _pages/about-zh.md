@@ -113,6 +113,8 @@ author: zh
 
 # 代表性论文
 
+<div class="selected-publications scroll-panel scroll-panel--selected" markdown="1">
+
 <div class='paper-box'><div class='paper-box-image'><img src='/images/AEA.png' alt="AEA 论文示意图" width="100%" loading="lazy" decoding="async"></div>
 <div class='paper-box-text' markdown="1">
 
@@ -266,6 +268,8 @@ Jing Hao*, <span class="paper-box-highlight">Moyun Liu*</span>, Jinrong Yang, Ku
 
 我们展示了如何将视觉基础模型融入简洁的分割流程，以提升对玻璃表面的理解能力。
 </div>
+</div>
+
 </div>
 
 # 主持或参研项目
@@ -451,6 +455,8 @@ Jing Hao*, <span class="paper-box-highlight">Moyun Liu*</span>, Jinrong Yang, Ku
     <h2>会议审稿</h2>
     <ul>
       <li>International Conference on Learning Representations (ICLR)</li>
+      <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</li>
+      <li>Robotics: Science and Systems (RSS)</li>
       <li>IEEE International Conference on Robotics and Automation (ICRA)</li>
       <li>International Conference on Intelligent Robots and Systems (IROS)</li>
       <li>ACM Multimedia (ACM MM)</li>

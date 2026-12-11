@@ -115,6 +115,8 @@ My current research interests include embodied AI, humanoid robotics, multimodal
 
 # Selected Publications
 
+<div class="selected-publications scroll-panel scroll-panel--selected" markdown="1">
+
 <div class='paper-box'><div class='paper-box-image'><img src='/images/AEA.png' alt="AEA paper overview" width="100%" loading="lazy" decoding="async"></div>
 <div class='paper-box-text' markdown="1">
 
@@ -268,6 +270,8 @@ Jing Hao*, <span class="paper-box-highlight">Moyun Liu*</span>, Jinrong Yang, Ku
 
 We show how vision foundation models can be injected into a simple segmentation pipeline to improve glass surface understanding.
 </div>
+</div>
+
 </div>
 
 # Experience
@@ -424,6 +428,8 @@ We show how vision foundation models can be injected into a simple segmentation 
     <h2>Reviewer for Conferences</h2>
     <ul>
       <li>International Conference on Learning Representations (ICLR)</li>
+      <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</li>
+      <li>Robotics: Science and Systems (RSS)</li>
       <li>IEEE International Conference on Robotics and Automation (ICRA)</li>
       <li>International Conference on Intelligent Robots and Systems (IROS)</li>
       <li>ACM Multimedia (ACM MM)</li>
